@@ -8,7 +8,10 @@ Currently the spreadsheet files are required to have their location data in two 
 |--------|--------|-----|-----|--------|
 | some   | data   | **120** | **446** | etc.   |
 
-Headers are required. Do **not** use numeric headers, like "1", "2". Headers like "1Column" and "Column1" are allowed. You can rename the columns later in the editor. 
+* Headers are required. 
+* Do **not** use numeric headers, like "1", "2". 
+* Headers like "1Column" and "Column1" are allowed. 
+You can rename the columns later in the editor. 
 
 ### Spatial data types - GeoJSON, OSM, KML, WKT, GPX
 These datatypes will work out of the box, with no other requirements than that they are valid. 
