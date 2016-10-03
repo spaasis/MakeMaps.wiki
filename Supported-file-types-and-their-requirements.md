@@ -13,6 +13,8 @@ Currently the spreadsheet files are required to have their location data in two 
 * Headers like "1Column" and "Column1" are allowed. 
 You can rename the columns later in the editor. 
 
+**Only the first sheet of a spreadsheet document is read**
+
 ### Spatial data types - GeoJSON, OSM, KML, WKT, GPX
 These datatypes will work out of the box, with no other requirements than that they are valid. 
 * GeoJSON files can be validated at [GeoJSONLint](http://geojsonlint.com/)
